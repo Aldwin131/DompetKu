@@ -30,9 +30,17 @@
             android:id="@+id/btnNavIncome"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginStart="4dp"
+            android:layout_marginHorizontal="4dp"
             android:layout_weight="1"
             android:text="Income" />
+
+        <Button
+            android:id="@+id/btnNavExpense"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:text="Expense" />
     </LinearLayout>
 
 </LinearLayout>
