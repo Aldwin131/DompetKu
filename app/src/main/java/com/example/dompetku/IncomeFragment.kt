@@ -25,6 +25,7 @@ class IncomeFragment : Fragment() {
         val listTransaksi = mutableListOf<Transaksi>()
     }
 
+    private lateinit var prefHelper: PrefHelper
     private lateinit var adapter: TransaksiAdapter
     private val listIncomeTampil = mutableListOf<Transaksi>()
     private var listNamaKategoriIncome = listOf<String>()
@@ -49,6 +50,12 @@ class IncomeFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+
+        prefHelper = PrefHelper(requireContext())
+        KategoriFragment.listKategori.clear()
+        KategoriFragment.listKategori.addAll(prefHelper.getKategoriList())
+        listTransaksi.clear()
+        listTransaksi.addAll(prefHelper.getTransaksiList())
 
         etNominal = view.findViewById(R.id.etNominalIncome)
         spKategori = view.findViewById(R.id.spKategoriIncome)
@@ -138,6 +145,7 @@ class IncomeFragment : Fragment() {
             }
         }
 
+        prefHelper.saveTransaksiList(listTransaksi)
         resetForm()
         refreshListIncome()
     }
@@ -162,6 +170,7 @@ class IncomeFragment : Fragment() {
             .setMessage("Yakin ingin menghapus pemasukan kategori '${transaksi.kategori}'?")
             .setPositiveButton("Hapus") { _, _ ->
                 listTransaksi.remove(transaksi)
+                prefHelper.saveTransaksiList(listTransaksi)
                 if (editingTransaksi?.id == transaksi.id) resetForm()
                 refreshListIncome()
                 Toast.makeText(requireContext(), "Pemasukan dihapus", Toast.LENGTH_SHORT).show()

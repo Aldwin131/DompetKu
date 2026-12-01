@@ -20,6 +20,7 @@ class KategoriFragment : Fragment() {
         val listKategori = mutableListOf<Kategori>()
     }
 
+    private lateinit var prefHelper: PrefHelper
     private lateinit var adapter: KategoriAdapter
     private var editingKategori: Kategori? = null
 
@@ -39,6 +40,10 @@ class KategoriFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+
+        prefHelper = PrefHelper(requireContext())
+        listKategori.clear()
+        listKategori.addAll(prefHelper.getKategoriList())
 
         etNamaKategori = view.findViewById(R.id.etNamaKategori)
         rbIncome = view.findViewById(R.id.rbIncome)
@@ -87,6 +92,7 @@ class KategoriFragment : Fragment() {
             resetForm()
         }
 
+        prefHelper.saveKategoriList(listKategori)
         adapter.notifyDataSetChanged()
         if (editingKategori == null) etNamaKategori.text.clear()
     }
@@ -109,6 +115,7 @@ class KategoriFragment : Fragment() {
             .setMessage("Yakin ingin menghapus kategori '${kategori.nama}'?")
             .setPositiveButton("Hapus") { _, _ ->
                 listKategori.remove(kategori)
+                prefHelper.saveKategoriList(listKategori)
                 adapter.notifyDataSetChanged()
                 if (editingKategori?.id == kategori.id) resetForm()
                 Toast.makeText(requireContext(), "Kategori dihapus", Toast.LENGTH_SHORT).show()
