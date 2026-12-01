@@ -19,28 +19,44 @@
         android:padding="6dp">
 
         <Button
+            android:id="@+id/btnNavDashboard"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="3dp"
+            android:layout_weight="1"
+            android:paddingHorizontal="4dp"
+            android:text="Dashboard"
+            android:textSize="11sp" />
+
+        <Button
             android:id="@+id/btnNavKategori"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginEnd="4dp"
+            android:layout_marginHorizontal="3dp"
             android:layout_weight="1"
-            android:text="Kategori" />
+            android:paddingHorizontal="4dp"
+            android:text="Kategori"
+            android:textSize="11sp" />
 
         <Button
             android:id="@+id/btnNavIncome"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginHorizontal="4dp"
+            android:layout_marginHorizontal="3dp"
             android:layout_weight="1"
-            android:text="Income" />
+            android:paddingHorizontal="4dp"
+            android:text="Income"
+            android:textSize="11sp" />
 
         <Button
             android:id="@+id/btnNavExpense"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginStart="4dp"
+            android:layout_marginStart="3dp"
             android:layout_weight="1"
-            android:text="Expense" />
+            android:paddingHorizontal="4dp"
+            android:text="Expense"
+            android:textSize="11sp" />
     </LinearLayout>
 
 </LinearLayout>

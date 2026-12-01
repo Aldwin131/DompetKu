@@ -22,7 +22,11 @@ class MainActivity : AppCompatActivity() {
         }
 
         if (savedInstanceState == null) {
-            replaceFragment(KategoriFragment())
+            replaceFragment(DashboardFragment())
+        }
+
+        findViewById<Button>(R.id.btnNavDashboard).setOnClickListener {
+            replaceFragment(DashboardFragment())
         }
 
         findViewById<Button>(R.id.btnNavKategori).setOnClickListener {
