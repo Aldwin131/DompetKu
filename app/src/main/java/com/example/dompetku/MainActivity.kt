@@ -40,6 +40,10 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnNavExpense).setOnClickListener {
             replaceFragment(ExpenseFragment())
         }
+
+        findViewById<Button>(R.id.btnNavTransaksi).setOnClickListener {
+            replaceFragment(TransaksiFragment())
+        }
     }
 
     private fun replaceFragment(fragment: Fragment) {

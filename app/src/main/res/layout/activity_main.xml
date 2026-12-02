@@ -16,47 +16,77 @@
         android:layout_height="wrap_content"
         android:background="#EEEEEE"
         android:orientation="horizontal"
-        android:padding="6dp">
+        android:padding="4dp">
 
         <Button
             android:id="@+id/btnNavDashboard"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginEnd="3dp"
+            android:layout_marginHorizontal="2dp"
             android:layout_weight="1"
-            android:paddingHorizontal="4dp"
+            android:insetLeft="0dp"
+            android:insetRight="0dp"
+            android:maxLines="1"
+            android:minWidth="0dp"
+            android:paddingHorizontal="2dp"
             android:text="Dashboard"
-            android:textSize="11sp" />
+            android:textSize="10sp" />
 
         <Button
             android:id="@+id/btnNavKategori"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginHorizontal="3dp"
+            android:layout_marginHorizontal="2dp"
             android:layout_weight="1"
-            android:paddingHorizontal="4dp"
+            android:insetLeft="0dp"
+            android:insetRight="0dp"
+            android:maxLines="1"
+            android:minWidth="0dp"
+            android:paddingHorizontal="2dp"
             android:text="Kategori"
-            android:textSize="11sp" />
+            android:textSize="10sp" />
 
         <Button
             android:id="@+id/btnNavIncome"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginHorizontal="3dp"
+            android:layout_marginHorizontal="2dp"
             android:layout_weight="1"
-            android:paddingHorizontal="4dp"
+            android:insetLeft="0dp"
+            android:insetRight="0dp"
+            android:maxLines="1"
+            android:minWidth="0dp"
+            android:paddingHorizontal="2dp"
             android:text="Income"
-            android:textSize="11sp" />
+            android:textSize="10sp" />
 
         <Button
             android:id="@+id/btnNavExpense"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginStart="3dp"
+            android:layout_marginHorizontal="2dp"
             android:layout_weight="1"
-            android:paddingHorizontal="4dp"
+            android:insetLeft="0dp"
+            android:insetRight="0dp"
+            android:maxLines="1"
+            android:minWidth="0dp"
+            android:paddingHorizontal="2dp"
             android:text="Expense"
-            android:textSize="11sp" />
+            android:textSize="10sp" />
+
+        <Button
+            android:id="@+id/btnNavTransaksi"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="2dp"
+            android:layout_weight="1"
+            android:insetLeft="0dp"
+            android:insetRight="0dp"
+            android:maxLines="1"
+            android:minWidth="0dp"
+            android:paddingHorizontal="2dp"
+            android:text="Transaksi"
+            android:textSize="10sp" />
     </LinearLayout>
 
 </LinearLayout>
