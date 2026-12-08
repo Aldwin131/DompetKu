@@ -33,6 +33,10 @@ class MainActivity : AppCompatActivity() {
             replaceFragment(KategoriFragment())
         }
 
+        findViewById<Button>(R.id.btnNavTransaksi).setOnClickListener {
+            replaceFragment(TransaksiFragment())
+        }
+
         findViewById<Button>(R.id.btnNavIncome).setOnClickListener {
             replaceFragment(IncomeFragment())
         }
@@ -41,8 +45,8 @@ class MainActivity : AppCompatActivity() {
             replaceFragment(ExpenseFragment())
         }
 
-        findViewById<Button>(R.id.btnNavTransaksi).setOnClickListener {
-            replaceFragment(TransaksiFragment())
+        findViewById<Button>(R.id.btnNavSaldo).setOnClickListener {
+            replaceFragment(SaldoFragment())
         }
     }
 
