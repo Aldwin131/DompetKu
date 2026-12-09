@@ -48,6 +48,10 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnNavSaldo).setOnClickListener {
             replaceFragment(SaldoFragment())
         }
+
+        findViewById<Button>(R.id.btnNavLaporan).setOnClickListener {
+            replaceFragment(LaporanFragment())
+        }
     }
 
     private fun replaceFragment(fragment: Fragment) {

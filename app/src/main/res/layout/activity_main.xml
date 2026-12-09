@@ -29,8 +29,13 @@
                 android:layout_height="40dp"
                 android:layout_marginHorizontal="2dp"
                 android:layout_weight="1"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"
+                android:maxLines="1"
+                android:minWidth="0dp"
+                android:paddingHorizontal="2dp"
                 android:text="Dashboard"
-                android:textSize="11sp" />
+                android:textSize="10sp" />
 
             <Button
                 android:id="@+id/btnNavKategori"
@@ -38,8 +43,13 @@
                 android:layout_height="40dp"
                 android:layout_marginHorizontal="2dp"
                 android:layout_weight="1"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"
+                android:maxLines="1"
+                android:minWidth="0dp"
+                android:paddingHorizontal="2dp"
                 android:text="Kategori"
-                android:textSize="11sp" />
+                android:textSize="10sp" />
 
             <Button
                 android:id="@+id/btnNavTransaksi"
@@ -47,8 +57,13 @@
                 android:layout_height="40dp"
                 android:layout_marginHorizontal="2dp"
                 android:layout_weight="1"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"
+                android:maxLines="1"
+                android:minWidth="0dp"
+                android:paddingHorizontal="2dp"
                 android:text="Transaksi"
-                android:textSize="11sp" />
+                android:textSize="10sp" />
         </LinearLayout>
 
         <LinearLayout
@@ -62,8 +77,13 @@
                 android:layout_height="40dp"
                 android:layout_marginHorizontal="2dp"
                 android:layout_weight="1"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"
+                android:maxLines="1"
+                android:minWidth="0dp"
+                android:paddingHorizontal="2dp"
                 android:text="Income"
-                android:textSize="11sp" />
+                android:textSize="10sp" />
 
             <Button
                 android:id="@+id/btnNavExpense"
@@ -71,8 +91,13 @@
                 android:layout_height="40dp"
                 android:layout_marginHorizontal="2dp"
                 android:layout_weight="1"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"
+                android:maxLines="1"
+                android:minWidth="0dp"
+                android:paddingHorizontal="2dp"
                 android:text="Expense"
-                android:textSize="11sp" />
+                android:textSize="10sp" />
 
             <Button
                 android:id="@+id/btnNavSaldo"
@@ -80,8 +105,27 @@
                 android:layout_height="40dp"
                 android:layout_marginHorizontal="2dp"
                 android:layout_weight="1"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"
+                android:maxLines="1"
+                android:minWidth="0dp"
+                android:paddingHorizontal="2dp"
                 android:text="Saldo"
-                android:textSize="11sp" />
+                android:textSize="10sp" />
+
+            <Button
+                android:id="@+id/btnNavLaporan"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginHorizontal="2dp"
+                android:layout_weight="1"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"
+                android:maxLines="1"
+                android:minWidth="0dp"
+                android:paddingHorizontal="2dp"
+                android:text="Laporan"
+                android:textSize="10sp" />
         </LinearLayout>
     </LinearLayout>
 
